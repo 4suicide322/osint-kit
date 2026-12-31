@@ -93,7 +93,6 @@ Formats: `md`, `json`, `csv`.
       "proxy": ""
     }
 	
-	
 	![demo](docs/demo.png)
 	
 
