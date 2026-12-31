@@ -92,10 +92,10 @@ Formats: `md`, `json`, `csv`.
       "variants": false,
       "proxy": ""
     }
+
 	
 	![demo](docs/demo.png)
 	
-
 ## License
 
 MIT
