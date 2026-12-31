@@ -4,6 +4,8 @@ All-in-one OSINT CLI for username, phone, domain, IP, EXIF, email, hash and HTTP
 
 [Русская версия](README_RU.md)
 
+![demo](docs/demo.png)
+
 ## Features
 
 - **Username lookup** — checks a nickname across 30 platforms.
@@ -93,9 +95,6 @@ Formats: `md`, `json`, `csv`.
       "proxy": ""
     }
 
-	
-	![demo](docs/demo.png)
-	
 ## License
 
 MIT

@@ -4,6 +4,8 @@
 
 [English version](README.md)
 
+![demo](docs/demo.png)
+
 ## Возможности
 
 - **Поиск по юзернейму** — проверка ника по 30 платформам.
@@ -92,10 +94,6 @@ TikTok может отвечать `403` для выходов Cloudflare WARP �
       "variants": false,
       "proxy": ""
     }
-	
-	![demo](docs/demo.png)
-	
-	
 
 ## Лицензия
 
